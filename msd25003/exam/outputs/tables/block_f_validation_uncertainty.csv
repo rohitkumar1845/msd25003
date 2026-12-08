@@ -1,0 +1,7 @@
+validation_check,metric,finding
+DCF Baseline EV vs Observed Market EV (Cross-Sectional),Spearman rho = 0.964 (p=0.0),Cross-sectional scale aligns across 10 Indian firms; pure RE trades at growth premium over steady-state DCF.
+Out-of-Sample Return & 1-Day 95% VaR Backtest,Active OOS breach rate = 4.17% vs 5.0% nominal,Predicted IS vol (22.24%) tracks OOS vol (18.98%).
+Composite Score Rank Stability Across Weight Regimes,"Spearman rho: Trans-Heavy=0.988, Phys-Heavy=0.976","Top overweight group (ADANIGREEN, POWERGRID, COROMANDEL, PIIND) and bottom underweight (NTPC, JSWENERGY) stay robust."
+Where Model Uncertainty Dominates Scenario Differences (Transition),"NTPC pass-through 50%-80% spread = $115,631M vs Orderly/Delayed diff = $23,475M",Tariff pass-through and WACC assumptions dominate NGFS scenario timing differences for regulated coal power.
+Where Model Uncertainty Dominates Strategy Differences (Physical),Paradip climate-stress NPV shift = +$3.25M vs Adaptation vs No-Action spread,Epistemic storm-frequency/severity calibration shifts 10-yr loss NPV more than static choice between adaptation and insurance.
+252-Day Bootstrap Sharpe Uncertainty (90% CI),"Climate-Aware Active Sharpe = 0.172 (90% CI: [-1.46, 1.90])",Short 3-year return history leaves wide Sharpe uncertainty; allocation rests primarily on structural carbon & physical risk.

@@ -1,0 +1,8 @@
+driver,ev_delta_musd
+Scenario: Current Policies vs Orderly,128197.9
+Scenario: Delayed vs Orderly,-23475.4
+Model: Pass-through 50% (vs 65%),-57815.5
+Model: Pass-through 80% (vs 65%),57815.5
+Model: WACC 7.5% (vs 8.5%),-27478.0
+Model: WACC 10.0% (vs 8.5%),25182.4
+Model: Terminal g 4.0% (vs 3.5%),-8094.4

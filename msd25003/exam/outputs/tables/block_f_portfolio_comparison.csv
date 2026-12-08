@@ -1,0 +1,4 @@
+portfolio,ann_ret_pct,ann_vol_pct,sharpe_vs_6p5,var95_1d_pct,es95_1d_pct,waci_tco2_per_musd,financed_tco2_per_musd_inv,hhi,wtd_esg_transition_0_9,one_way_turnover_pct
+Market-Cap Benchmark,12.3,22.94,0.253,2.137,3.172,5715.6,1633.8,0.1823,6.1,0.0
+Equal-Weight Baseline,9.13,20.78,0.126,1.999,2.985,3148.5,860.9,0.1,6.1,38.4
+Climate-Aware Active (Capped),10.16,21.23,0.172,2.126,3.02,3091.8,887.1,0.1215,6.51,29.3

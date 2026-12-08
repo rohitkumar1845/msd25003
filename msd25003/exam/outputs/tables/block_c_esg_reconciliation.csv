@@ -1,0 +1,11 @@
+ticker,sector,emissions_fy,brsr_assurance,constructed_disclosure_A_0_9,constructed_transition_B_0_9,divergence_abs,constructed_note
+NTPC.NS,Power,FY26,Reasonable Assurance (BRSR Core),7,3,4,Constructed academic rubric (0-9); NOT a proprietary ESG rating.
+TATAPOWER.NS,Power,FY26,Reasonable Assurance (BRSR Core),8,6,2,Constructed academic rubric (0-9); NOT a proprietary ESG rating.
+POWERGRID.NS,Power,FY26,"Reasonable Assurance (TUV India, BRSR Core)",8,8,0,Constructed academic rubric (0-9); NOT a proprietary ESG rating.
+ADANIGREEN.NS,Power,FY26,Reasonable Assurance (BRSR Core),7,9,2,Constructed academic rubric (0-9); NOT a proprietary ESG rating.
+JSWENERGY.NS,Power,FY25,"Reasonable Assurance (Bureau Veritas, BRSR Core)",7,5,2,Constructed academic rubric (0-9); NOT a proprietary ESG rating.
+COROMANDEL.NS,Agriculture,FY26,"Reasonable Assurance (TUV India, BRSR Core)",8,7,1,Constructed academic rubric (0-9); NOT a proprietary ESG rating.
+UPL.NS,Agriculture,FY25,"Reasonable Assurance (TUV SUD, BRSR/Sustainability)",7,6,1,Constructed academic rubric (0-9); NOT a proprietary ESG rating.
+CHAMBLFERT.NS,Agriculture,FY25,"Reasonable Assurance (Moore Singhi Advisors, BRSR Core)",6,4,2,Constructed academic rubric (0-9); NOT a proprietary ESG rating.
+PIIND.NS,Agriculture,FY24,Limited/Internal Verification (transitioning to BRSR Core),5,7,2,Constructed academic rubric (0-9); NOT a proprietary ESG rating.
+GODREJAGRO.NS,Agriculture,FY25,"Reasonable Assurance (Intertek India, BRSR Core)",7,6,1,Constructed academic rubric (0-9); NOT a proprietary ESG rating.

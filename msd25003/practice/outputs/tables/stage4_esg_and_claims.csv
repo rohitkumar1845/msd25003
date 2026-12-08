@@ -1,0 +1,5 @@
+ticker,sector,emissions_fy,score_A,score_B,divergence
+NTPC.NS,Power,FY26,7,3,4
+TATAPOWER.NS,Power,FY26,8,6,2
+COROMANDEL.NS,Agriculture,FY26,8,7,1
+CHAMBLFERT.NS,Agriculture,FY25,6,4,2

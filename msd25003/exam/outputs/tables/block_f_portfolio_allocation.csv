@@ -1,0 +1,11 @@
+ticker,sector,market_cap_musd,emis_intensity_tco2_per_musd,esg_transition_B,carbon_score,esg_score,physical_score,composite_score,score_trans_heavy,score_phys_heavy,stance,benchmark_w,climate_aware_w,active_tilt_pp
+ADANIGREEN.NS,Power,21717.24,61.83,9,0.571,1.0,0.719,0.766,0.708,0.752,Overweight,0.1806,0.15,-3.06
+POWERGRID.NS,Power,26537.68,54.03,8,0.585,0.889,0.578,0.689,0.659,0.657,Overweight,0.2206,0.15,-7.06
+PIIND.NS,Agriculture,2689.33,211.79,7,0.445,0.778,0.675,0.63,0.574,0.643,Overweight,0.0224,0.08,5.76
+GODREJAGRO.NS,Agriculture,1222.54,38.51,6,0.619,0.667,0.524,0.607,0.612,0.584,Overweight,0.0102,0.0328,2.26
+UPL.NS,Agriculture,5160.04,151.75,6,0.479,0.667,0.61,0.584,0.552,0.591,Overweight,0.0429,0.1245,8.16
+COROMANDEL.NS,Agriculture,6212.78,127.93,7,0.497,0.778,0.368,0.557,0.541,0.503,Overweight,0.0517,0.1325,8.09
+CHAMBLFERT.NS,Agriculture,1534.68,664.92,4,0.327,0.444,0.658,0.467,0.422,0.522,Neutral,0.0128,0.0219,0.91
+TATAPOWER.NS,Power,11250.47,4359.15,6,0.132,0.667,0.497,0.429,0.339,0.448,Neutral,0.0935,0.1349,4.14
+JSWENERGY.NS,Power,9886.04,10215.21,5,0.044,0.556,0.565,0.379,0.276,0.433,Underweight / Engage,0.0822,0.0534,-2.88
+NTPC.NS,Power,34067.9,15599.54,3,0.0,0.333,0.659,0.314,0.215,0.413,Underweight / Engage,0.2832,0.12,-16.32

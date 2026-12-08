@@ -1,0 +1,16 @@
+{
+  "roll_number": "msd25003",
+  "as_of_date": "2026-12-03",
+  "runtime_sec": 1.13,
+  "waci_mcap": 5715.6,
+  "waci_active": 3091.8,
+  "waci_reduction_pct": -45.9,
+  "turnover_pct": 29.3,
+  "ev_crosscheck_spearman_rho": 0.964,
+  "mean_esg_divergence": 1.7,
+  "paradip_no_action_eal_musd": 1.238,
+  "paradip_no_action_p99_musd": 20.19,
+  "paradip_combined_p99_musd": 3.79,
+  "sgrb_cumulative_inr_cr": 57697,
+  "dashboard_path": "/Users/rohitkumarmeena/Downloads/climate-finance-capstone-student-pack/msd25003/exam/outputs/dashboard/climate_capstone_dashboard.html"
+}

@@ -1,0 +1,78 @@
+{
+  "as_of_date": "2026-12-03",
+  "roll_number": "msd25003",
+  "sources": [
+    {
+      "id": "yahoo_finance_equities",
+      "name": "Yahoo Finance NSE Equity Financials & 3Y Prices",
+      "url": "https://finance.yahoo.com/",
+      "retrieved_on": "2026-12-03",
+      "licence": "Public market data via yfinance (educational use)",
+      "units": "INR/share, USD millions (converted at 92.874 INR/USD)",
+      "geography": "India (NSE)",
+      "coverage": "FY2026 financials + 2023-12-04 to 2026-12-03 daily close",
+      "local_file": "data/sample/equity_prices_3y.csv",
+      "sha256": "3c080cd66491e314c511a950548d2dccb9b0519cece2197a151ca43dab17b3e3"
+    },
+    {
+      "id": "company_brsr_filings",
+      "name": "SEBI BRSR & Integrated Annual Reports (NTPC, Tata Power, Coromandel, Chambal)",
+      "url": "https://www.bseindia.com/ & company sustainability portals",
+      "retrieved_on": "2026-12-03",
+      "licence": "Public statutory corporate disclosures (SEBI BRSR mandate)",
+      "units": "tCO2e",
+      "geography": "India",
+      "coverage": "FY2025-26 (NTPC, Tata Power, Coromandel) and FY2024-25 (Chambal)",
+      "local_file": "data/sample/practice_universe_msd25003.csv",
+      "sha256": "20d7cf25061a84a73c308bb6f14f96449df50c4012be4df1ac32a74d396a1974"
+    },
+    {
+      "id": "owid_co2",
+      "name": "Our World in Data CO2 and Greenhouse Gas Emissions",
+      "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+      "retrieved_on": "2026-12-03",
+      "licence": "CC BY 4.0",
+      "units": "MtCO2, tCO2/person",
+      "geography": "India (IND)",
+      "coverage": "1990-2025",
+      "local_file": "data/sample/owid_india_co2.csv",
+      "sha256": "9e9198a27aca4cf6ac594023f4a704e8cd927384ec1a72e215ab62d769f6fbee"
+    },
+    {
+      "id": "worldbank_wdi",
+      "name": "World Bank World Development Indicators API",
+      "url": "https://api.worldbank.org/v2/country/IND/indicator/",
+      "retrieved_on": "2026-12-03",
+      "licence": "CC BY 4.0",
+      "units": "%, current USD, headcount",
+      "geography": "India (IND)",
+      "coverage": "1990-2025",
+      "local_file": "data/sample/worldbank_india_indicators.csv",
+      "sha256": "be14128f488cd39bf0456113e6795782ed603bda6008886773fe063f6ec05500"
+    },
+    {
+      "id": "open_meteo_era5_paradip",
+      "name": "Open-Meteo ERA5 Reanalysis Daily Archive for Paradip Port (20.265N, 86.676E)",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "retrieved_on": "2026-12-03",
+      "licence": "CC BY 4.0 (Copernicus ERA5 via Open-Meteo)",
+      "units": "deg C, mm, km/h",
+      "geography": "Paradip Port, Odisha, India",
+      "coverage": "1995-2025 annual aggregates",
+      "local_file": "data/sample/era5_paradip_annual_1995_2025.csv",
+      "sha256": "f4793f3913b7b6eedf2cfa38804d3015cb8eedba2ceea5719b5a9417e642ce97"
+    },
+    {
+      "id": "goi_sgrb_framework",
+      "name": "Government of India Sovereign Green Bond Framework & RBI Auction / Allocation Disclosures",
+      "url": "https://dea.gov.in/",
+      "retrieved_on": "2026-12-03",
+      "licence": "Public Government of India policy document",
+      "units": "INR crore, % yield",
+      "geography": "India",
+      "coverage": "Nov 2022 Framework; FY23-FY25 issuances (7.10% 5Y, 7.29% 10Y)",
+      "local_file": "notebooks/practice_capstone.ipynb",
+      "sha256": "document_reference_only"
+    }
+  ]
+}

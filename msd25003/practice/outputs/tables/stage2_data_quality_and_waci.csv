@@ -1,0 +1,5 @@
+ticker,fin_fy,emissions_fy,s1_s2_missing,scope3_missing,fy_lag_flag,assurance
+NTPC.NS,2026-03-31,FY26,False,True,False,Reasonable Assurance (BRSR Core)
+TATAPOWER.NS,2026-03-31,FY26,False,True,False,Reasonable Assurance (BRSR Core)
+COROMANDEL.NS,2026-03-31,FY26,False,True,False,"Reasonable Assurance (TUV India, BRSR Core)"
+CHAMBLFERT.NS,2026-03-31,FY25,False,False,True,"Reasonable Assurance (Moore Singhi Advisors, BRSR Core)"

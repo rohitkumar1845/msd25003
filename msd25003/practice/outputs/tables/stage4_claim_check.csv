@@ -1,0 +1,4 @@
+entity,claim,evidence_citation,status
+GoI Sovereign Green Bond,"Proceeds fund clean transport, renewables & green energy without fossil lock-in","GoI SGrB Framework (Nov 2022) & CICERO SPO ('Medium Green', Governance 'Good'); CAG annual audit","Supported (Medium Green; nuclear & large hydro excluded, though grid-integration indirect emissions unquantified)"
+NTPC.NS,BRSR Core reasonable assurance & Net Zero / RE capacity expansion roadmap,NTPC BRSR FY2025-26 (Scope 1 = 309.01 MtCO2e; RE share ~15%),"Partial gap: Scope 1+2 assured, but consolidated Scope 3 boundary incomplete & coal output remains >80%"
+CHAMBLFERT.NS,Energy-efficiency gains lower GHG intensity per tonne of urea,"Chambal BRSR FY2024-25 (S1 = 1.48 MtCO2e, S3 = 1.20 MtCO2e; Moore Singhi assurance)",Lag gap: FY26 BRSR not yet harmonized with FY26 financial close; natural gas feedstock lock-in

@@ -1,0 +1,11 @@
+ticker,sector,observed_ev_musd,ev_current_policies_musd,ev_india_ccts_musd,ev_ngfs_orderly_musd,ev_ngfs_delayed_musd,ccts_impact_pct,orderly_impact_pct,delayed_impact_pct
+NTPC.NS,Power,63247.7,30700.4,-26060.3,-97497.6,-120973.0,-184.9,-417.6,-494.0
+TATAPOWER.NS,Power,19841.6,8904.8,3642.7,-415.5,739.7,-59.1,-104.7,-91.7
+POWERGRID.NS,Power,42856.4,41513.9,41466.1,41405.9,41386.1,-0.1,-0.3,-0.3
+ADANIGREEN.NS,Power,32639.6,18295.4,18640.9,19064.9,19284.0,1.9,4.2,5.4
+JSWENERGY.NS,Power,18171.1,10120.4,6344.8,1592.9,1873.8,-37.3,-84.3,-81.5
+COROMANDEL.NS,Agriculture,6915.7,2895.3,2850.3,2793.3,2777.4,-1.6,-3.5,-4.1
+UPL.NS,Agriculture,7698.5,5091.4,4956.0,4784.5,4736.7,-2.7,-6.0,-7.0
+CHAMBLFERT.NS,Agriculture,1649.6,2268.2,2027.7,1723.1,1638.2,-10.6,-24.0,-27.8
+PIIND.NS,Agriculture,2726.2,2114.9,2090.4,2059.2,2050.6,-1.2,-2.6,-3.0
+GODREJAGRO.NS,Agriculture,1392.0,318.9,312.0,303.4,301.0,-2.1,-4.9,-5.6

@@ -1,0 +1,7 @@
+metric,value
+ERA5 empirical severe gust years (>=90 km/h),0.194
+ERA5 empirical extreme rain years (>=110 mm/d),0.516
+ERA5 compound hazard years,0.581
+Storm-day wind-vs-rain correlation,-0.249
+"No-action NPV shift (Climate Stress vs Stationary, $M)",3.25
+"Stationary NPV diff (Adaptation vs No Action, $M)",1.68

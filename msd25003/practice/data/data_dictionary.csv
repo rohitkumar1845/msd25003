@@ -1,0 +1,26 @@
+name,type,unit,source,notes,formula
+ticker,string,NSE symbol,Yahoo Finance,Exchange ticker (.NS),
+company_name,string,text,NSE / Company BRSR,Legal entity name,
+sector,string,Power | Agriculture,Handout msd25003,Assigned sector pair,
+fy_period_end,date,YYYY-MM-DD,Yahoo Finance FY26,Fiscal year end date,
+last_price_inr,float,INR/share,Yahoo Finance,Adjusted close on 2026-12-03,
+market_cap_musd,float,USD millions,Yahoo Finance,Market cap converted at usdinr_rate,market_cap_inr / usdinr_rate / 1e6
+revenue_musd,float,USD millions,Yahoo Finance FY26,Total operating revenue,revenue_inr / usdinr_rate / 1e6
+ebit_musd,float,USD millions,Yahoo Finance FY26,Operating income / EBIT,ebit_inr / usdinr_rate / 1e6
+total_debt_musd,float,USD millions,Yahoo Finance FY26,Total balance-sheet debt,debt_inr / usdinr_rate / 1e6
+capex_musd,float,USD millions,Yahoo Finance FY26,Annual capital expenditure,abs(capex_inr) / usdinr_rate / 1e6
+beta_yf,float,dimensionless,Yahoo Finance,Equity beta vs market,
+usdinr_rate,float,INR/USD,Yahoo Finance (INR=X),Spot FX rate as of 2026-12-03,
+emissions_fy,string,FY25 | FY26,Company BRSR,Fiscal year of GHG disclosure,
+scope1_tco2e,float,tCO2e,Company BRSR,Observed direct Scope 1 GHG emissions,
+scope2_tco2e,float,tCO2e,Company BRSR,Observed indirect Scope 2 GHG emissions,
+scope3_tco2e,float,tCO2e,Company BRSR,Observed Scope 3 where disclosed; NaN if omitted,
+scope1_2_tco2e,float,tCO2e,Derived,Combined Scope 1 + Scope 2 emissions,scope1_tco2e + scope2_tco2e
+emis_intensity_tco2_per_musd,float,tCO2e / USD M,Derived,Revenue carbon intensity,scope1_2_tco2e / revenue_musd
+weight,float,fraction (0-1),Constructed assumption,Equal-weight baseline portfolio weight,1 / N
+physical_exposure,float,0-1 index,Constructed,Physical hazard exposure score (coastal/monsoon/heat),Expert rubric
+transition_exposure,float,0-1 index,Constructed,Transition exposure score (carbon intensity & policy),Expert rubric
+primary_channel,string,physical | transition,Derived,Dominant climate risk transmission channel,transition if transition_exposure >= physical_exposure else physical
+hazard_index,float,0-1 index,Constructed from ERA5/coastal links,Asset-level coastal/climate hazard score,Rubric + ERA5 Paradip benchmark
+esg_disclosure_score_A,float,0-9 score,Constructed,Constructed transparency & BRSR assurance score,Rubric (0-9)
+esg_transition_score_B,float,0-9 score,Constructed,Constructed transition-readiness & low-carbon mix score,Rubric (0-9)

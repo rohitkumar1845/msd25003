@@ -1,0 +1,11 @@
+ticker,sector,fy_period_end,emissions_fy,fy_lag_years,s3_disclosed_flag,brsr_assurance,source_brsr,price_obs_days,price_missing_pct
+NTPC.NS,Power,2026-03-31,FY26,0,False,Reasonable Assurance (BRSR Core),NTPC Limited BRSR FY2025-26,740,0.0
+TATAPOWER.NS,Power,2026-03-31,FY26,0,False,Reasonable Assurance (BRSR Core),Tata Power Integrated Annual Report & BRSR FY2025-26,740,0.0
+POWERGRID.NS,Power,2026-03-31,FY26,0,False,"Reasonable Assurance (TUV India, BRSR Core)",Power Grid Corp of India BRSR FY2025-26,740,0.0
+ADANIGREEN.NS,Power,2026-03-31,FY26,0,False,Reasonable Assurance (BRSR Core),Adani Green Energy BRSR FY2025-26,740,0.0
+JSWENERGY.NS,Power,2026-03-31,FY25,1,False,"Reasonable Assurance (Bureau Veritas, BRSR Core)",JSW Energy BRSR FY2024-25 (harmonized S1+S2; FY26 S1 noted in QA),740,0.0
+COROMANDEL.NS,Agriculture,2026-03-31,FY26,0,False,"Reasonable Assurance (TUV India, BRSR Core)",Coromandel International BRSR FY2025-26,740,0.0
+UPL.NS,Agriculture,2026-03-31,FY25,1,True,"Reasonable Assurance (TUV SUD, BRSR/Sustainability)",UPL Limited Sustainability Report FY2024-25,740,0.0
+CHAMBLFERT.NS,Agriculture,2026-03-31,FY25,1,True,"Reasonable Assurance (Moore Singhi Advisors, BRSR Core)",Chambal Fertilisers BRSR FY2024-25,740,0.0
+PIIND.NS,Agriculture,2026-03-31,FY24,2,False,Limited/Internal Verification (transitioning to BRSR Core),PI Industries BRSR FY2023-24,740,0.0
+GODREJAGRO.NS,Agriculture,2026-03-31,FY25,1,True,"Reasonable Assurance (Intertek India, BRSR Core)",Godrej Agrovet BRSR FY2024-25,740,0.0

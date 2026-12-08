@@ -1,0 +1,9 @@
+regime,strategy,eal_musd,p95_musd,p99_musd,cvar99_musd,npv_10yr_total_cost_musd,mean_index_basis_error_musd
+Stationary ERA5 (p=0.10),no_action,1.238,12.29,20.19,23.05,8.31,0.0
+Stationary ERA5 (p=0.10),adaptation,0.743,7.37,12.11,13.83,9.99,0.0
+Stationary ERA5 (p=0.10),parametric_insurance,0.426,3.12,10.19,13.05,8.9,0.742
+Stationary ERA5 (p=0.10),combined,0.206,1.97,3.79,4.68,12.43,0.742
+"Climate Stress (+20% freq, +15% sev)",no_action,1.724,15.68,23.99,27.08,11.56,0.0
+"Climate Stress (+20% freq, +15% sev)",adaptation,1.034,9.41,14.39,16.25,11.95,0.0
+"Climate Stress (+20% freq, +15% sev)",parametric_insurance,0.685,5.72,13.99,17.08,10.64,0.67
+"Climate Stress (+20% freq, +15% sev)",combined,0.276,2.41,4.7,6.33,12.9,0.67

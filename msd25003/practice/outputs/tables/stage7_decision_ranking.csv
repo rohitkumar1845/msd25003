@@ -1,0 +1,5 @@
+ticker,sector,weight,carbon_penalty,esg_readiness,physical_risk,score,score_trans_heavy,recommended_weight
+COROMANDEL.NS,Agriculture,0.25,0.503,0.778,0.632,0.557,0.541,0.4
+CHAMBLFERT.NS,Agriculture,0.25,0.673,0.444,0.342,0.467,0.422,0.25
+TATAPOWER.NS,Power,0.25,0.868,0.667,0.503,0.429,0.339,0.2
+NTPC.NS,Power,0.25,1.0,0.333,0.341,0.314,0.215,0.15

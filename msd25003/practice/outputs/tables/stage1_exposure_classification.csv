@@ -1,0 +1,5 @@
+ticker,company_name,sector,physical_exposure,transition_exposure,primary_channel,transmission_note
+NTPC.NS,NTPC Limited,Power,0.55,0.92,transition,Coal-heavy fleet faces high carbon-price/CCTS transition risk plus heat/water cooling stress.
+TATAPOWER.NS,Tata Power Company Ltd,Power,0.68,0.72,transition,Coastal thermal import assets face cyclone/surge disruption while scaling renewables toward 70% target.
+COROMANDEL.NS,Coromandel International Ltd,Agriculture,0.78,0.45,physical,East-coast fertilizer terminals face Bay of Bengal cyclone/flood shutdowns and monsoon demand swings.
+CHAMBLFERT.NS,Chambal Fertilisers & Chemicals Ltd,Agriculture,0.58,0.76,transition,Natural-gas feedstock urea faces CCTS/carbon cost exposure and monsoon/heat-driven agri subsidy cycles.

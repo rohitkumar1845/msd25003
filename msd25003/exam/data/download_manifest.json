@@ -1,0 +1,90 @@
+{
+  "as_of_date": "2026-12-03",
+  "roll_number": "msd25003",
+  "sources": [
+    {
+      "id": "yahoo_finance_equities",
+      "name": "Yahoo Finance NSE 10-Holding Financials, FX (INR=X), Nifty 50 (^NSEI) & 3Y Daily Prices",
+      "url": "https://finance.yahoo.com/",
+      "retrieved_on": "2026-12-03",
+      "licence": "Public market data via yfinance (educational use)",
+      "units": "INR/share, USD millions (converted at 92.874 INR/USD)",
+      "geography": "India (NSE)",
+      "coverage": "FY2026 financials + 2023-12-04 to 2026-12-03 (741 trading days)",
+      "local_file": "data/sample/equity_prices_3y.csv",
+      "sha256": "c2baafa25aaa2f7ce54791982d6216789b36e8ed1c55a0e633c36216963cf09b"
+    },
+    {
+      "id": "company_brsr_filings_10",
+      "name": "SEBI BRSR & Integrated Annual Reports for 10 Indian Power & Agriculture Firms",
+      "url": "https://www.bseindia.com/ & https://www.nseindia.com/ & corporate sustainability portals",
+      "retrieved_on": "2026-12-03",
+      "licence": "Public statutory corporate disclosures (SEBI BRSR framework)",
+      "units": "tCO2e",
+      "geography": "India",
+      "coverage": "FY2025-26 (5 firms), FY2024-25 (4 firms), FY2023-24 (1 firm)",
+      "local_file": "data/sample/exam_universe_msd25003.csv",
+      "sha256": "86034433d113a3ea6063a133ceb37a63ca1ce82263afdecf07a69f5eb3bf9bd6"
+    },
+    {
+      "id": "owid_co2",
+      "name": "Our World in Data CO2 and Greenhouse Gas Emissions (India, China, Indonesia, Brazil, World)",
+      "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+      "retrieved_on": "2026-12-03",
+      "licence": "CC BY 4.0",
+      "units": "MtCO2, tCO2/person",
+      "geography": "India & global peers",
+      "coverage": "1990-2025",
+      "local_file": "data/sample/owid_india_peers_co2.csv",
+      "sha256": "fbe9897695de5ec6ca53b8368434933cc48ee6345f62389a36a0d890354e96b4"
+    },
+    {
+      "id": "worldbank_wdi",
+      "name": "World Bank World Development Indicators API (India)",
+      "url": "https://api.worldbank.org/v2/country/IND/indicator/",
+      "retrieved_on": "2026-12-03",
+      "licence": "CC BY 4.0",
+      "units": "%, current USD, headcount",
+      "geography": "India (IND)",
+      "coverage": "1990-2025",
+      "local_file": "data/sample/worldbank_india_indicators.csv",
+      "sha256": "be14128f488cd39bf0456113e6795782ed603bda6008886773fe063f6ec05500"
+    },
+    {
+      "id": "open_meteo_era5_paradip_daily",
+      "name": "Open-Meteo ERA5 Reanalysis Daily & Annual Archive for Paradip Port (20.265N, 86.676E)",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "retrieved_on": "2026-12-03",
+      "licence": "CC BY 4.0 (Copernicus ERA5 via Open-Meteo)",
+      "units": "deg C, mm/day, km/h",
+      "geography": "Paradip Port, Odisha, India",
+      "coverage": "1995-01-01 to 2025-12-31 (11,323 daily records)",
+      "local_file": "data/sample/era5_paradip_daily_1995_2025.csv",
+      "sha256": "8d2f7cdce8a76ff94946cfa5bfa8f0d652d72778c2c0ec2994ab54d2b2d085e0"
+    },
+    {
+      "id": "paradip_port_authority",
+      "name": "Paradip Port Authority Operational & Financial Disclosures (FY25 & FY26)",
+      "url": "https://paradipport.gov.in/ & https://pib.gov.in/",
+      "retrieved_on": "2026-12-03",
+      "licence": "Public Government of India port authority release",
+      "units": "MMT cargo, INR crore",
+      "geography": "Paradip, Odisha, India",
+      "coverage": "FY2024-25 (150.41 MMT, Rs 2,452.40 Cr) & FY2025-26 (156.45 MMT, Rs 2,530.14 Cr)",
+      "local_file": "src/block_d_risk_transfer.py",
+      "sha256": "document_reference_only"
+    },
+    {
+      "id": "goi_sgrb_and_ngfs",
+      "name": "GoI Sovereign Green Bond Framework (Nov 2022) / RBI Auctions / CICERO SPO & NGFS Phase V Reference",
+      "url": "https://dea.gov.in/ & https://www.ngfs.net/",
+      "retrieved_on": "2026-12-03",
+      "licence": "Public sovereign & central-bank climate scenario documentation",
+      "units": "INR crore, % yield, USD/tCO2",
+      "geography": "India / Global IAMs",
+      "coverage": "Nov 2022 Framework; FY23-FY25 issuances; 2026-2035 scenario horizon",
+      "local_file": "src/block_e_instruments.py",
+      "sha256": "document_reference_only"
+    }
+  ]
+}

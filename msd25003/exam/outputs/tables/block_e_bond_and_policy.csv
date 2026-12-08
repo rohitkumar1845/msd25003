@@ -1,0 +1,7 @@
+instrument_case,coupon_pct,yield_pct,maturity_yrs,price_per_100,dv01_per_100
+"GoI SGrB 5Y (Observed UoP, 4 bps greenium)",7.1,6.96,5,100.575,0.0412
+"GoI SGrB 5Y (No greenium, 7.00% sovereign curve)",7.1,7.0,5,100.41,0.0411
+"GoI SGrB 10Y (Observed UoP, 4 bps greenium)",7.29,7.16,10,100.906,0.0701
+"GoI SGrB 10Y (No greenium, 7.20% sovereign curve)",7.29,7.2,10,100.626,0.0699
+"Illustrative 5Y SLB Counterfactual (Target Met, 7.10%)",7.1,7.0,5,100.41,0.0411
+Illustrative 5Y SLB Counterfactual (+25 bps Step-Up),7.35,7.0,5,101.435,0.0414
